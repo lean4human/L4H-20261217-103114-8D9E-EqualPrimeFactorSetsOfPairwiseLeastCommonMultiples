@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-103114-8D9E-EqualPrimeFactorSetsOfPairwiseLeastCommonMultiples",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f4146481e0ddfd786adcbdfa26e9e8d3e325fad9f74e5d1c28ad8e3f8bc9583d",
+      "source": {
+        "revision": "67e5ebb0cb2327d371cadfc21212ef905de936e5",
+        "path": "README.md",
+        "sha256": "77464a59b5b661683f7611f9a216531399b1ede635bc2bf311fa7d2518b5718e",
+        "authors": [
+          "Carl Pomerance"
+        ],
+        "locator": "Western Number Theory Problems (1991), printed page 9 (PDF page 9), problem 91:01, second paragraph. The assumptions come from the first paragraph.",
+        "prior_credit": "The workshop document attributes the prime-factor question in the second paragraph to Carl Pomerance. Paul Erdős is credited with the equal least common multiple question in the first paragraph."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive real number $c$, does there exist a natural number $n_0(c)$ such that for every natural number $n>n_0(c)$ and every set $A$ satisfying the assumptions below, there are three distinct elements $x,y,z\\in A$ for which\n\n$$\\begin{aligned}P(\\operatorname{lcm}(x,y)) &= P(\\operatorname{lcm}(x,z))\\\\&= P(\\operatorname{lcm}(y,z))\\end{aligned}$$\n\nHere $P(m)$ denotes the set of prime divisors of $m$.",
+          "title": "Pomerance’s question on equal prime-factor sets of pairwise least common multiples",
+          "value": "The Lean target fixes both strict density thresholds and the equality of the prime-factor sets of all three pairwise least common multiples. It gives a precise statement for a proof or disproof of Pomerance’s question."
+        },
+        "zh": {
+          "statement": "对每个正实数 $c$，是否存在自然数 $n_0(c)$，使得对每个满足 $n>n_0(c)$ 的自然数 $n$，任取满足下列假设的集合 $A$，都能找到三个互不相同的元素 $x,y,z\\in A$，使得\n\n$$\\begin{aligned}P(\\operatorname{lcm}(x,y)) &= P(\\operatorname{lcm}(x,z))\\\\&= P(\\operatorname{lcm}(y,z))\\end{aligned}$$\n\n其中 $P(m)$ 表示 $m$ 的素因子集合。",
+          "title": "Pomerance 关于两两最小公倍数的素因子集合相等的问题",
+          "value": "Lean 命题保留了关于集合大小和上界的两个严格不等式，并要求三个两两最小公倍数的素因子集合相等，供证明或否证 Pomerance 的提问使用。"
+        }
+      }
+    }
+  }
 }
